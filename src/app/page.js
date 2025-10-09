@@ -11,12 +11,12 @@
 import { SignInButton, SignUpButton } from "@clerk/nextjs";
 import { auth, currentUser } from "@clerk/nextjs/server";
 import Link from "next/link";
-import "./homepageStyling.css";
+import "./styles/homepageStyling.css";
 import "./globals.css";
 
 export default async function Home() {
   const { isAuthenticated } = await auth();
-
+  //!put this into components?
   if (!isAuthenticated) {
     return (
       // <div className={homeStyling.homePageButtonsContainer}>

@@ -1,8 +1,21 @@
-export default function Posts() {
+// import { currentUser } from "@clerk/nextjs/server";
+
+export default async function Posts() {
+  // const user = await currentUser();
+  // const name = user.name;
+  // console.log(user);
+  // console.log(user.id);
+  // console.log(user.firstName);
+  // console.log(user.lastName);
+
+  //get posts
+  //map posts
+
   return (
     <div>
       <h1>Posts Page</h1>
-      <h2>Super Secret post list for special users</h2>
+
+      <p>{user.firstName}</p>
     </div>
   );
 }

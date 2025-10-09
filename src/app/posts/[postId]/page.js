@@ -8,3 +8,4 @@ export default function PostPage() {
     </div>
   );
 }
+//! this wont work until DB query returns no id

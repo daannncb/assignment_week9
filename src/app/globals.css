@@ -50,11 +50,13 @@ text bodies, comments
 header styling*/
 
 .largeHeader {
+  font-family: "Nunito", sans-serif;
   font-weight: 700;
   font-size: xx-large;
 }
 
 .smallHeader {
+  font-family: "Nunito", sans-serif;
   font-weight: 600;
   font-size: x-large;
 }

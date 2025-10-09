@@ -1,14 +1,13 @@
-import { Suspense } from "react";
-import { SlowComponent } from "@/components/SlowComponent";
+import "@/app/globals.css";
+import { SignIn } from "@clerk/nextjs";
 
-export default function SignIn() {
+export default function SignInPage() {
   return (
-    <div>
-      <h1>Page loads with suspense</h1>
-      <Suspense fallback={<p>Loading...</p>}>
-        <SlowComponent></SlowComponent>
-        <h1>Sign In to my app</h1>
-      </Suspense>
+    <div className="flex-col justify-self-center">
+      <div className="justify-self-center pb-20">
+        <h1 className="largeHeader">Sign In</h1>
+      </div>
+      <SignIn />
     </div>
   );
 }

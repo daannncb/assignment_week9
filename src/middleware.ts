@@ -4,7 +4,7 @@ import {
   createRouteMatcher,
 } from "@clerk/nextjs/server";
 
-const isProtected = createRouteMatcher(["/posts(.*)", "/supersecretroute(.*)"]);
+const isProtected = createRouteMatcher(["/posts(.*)", "/users(.*)"]);
 //protects /posts and anthing after
 
 export default clerkMiddleware(async (auth, req) => {
