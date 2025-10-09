@@ -1,0 +1,30 @@
+.homePageButtonsContainer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  height: 60vh;
+  width: auto;
+  gap: 50px;
+  padding-top: 8rem;
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+/* media query grid template ROWS! */
+
+.homePageButtons {
+  display: flex;
+  flex-direction: column;
+  width: inherit;
+  height: auto;
+  justify-content: center;
+  align-items: center;
+  background-color: green;
+  border: 4px solid blue;
+  border-radius: 100px;
+  font-family: "Nunito", sans-serif;
+}
+
+.authButtons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}

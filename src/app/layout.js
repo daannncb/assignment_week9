@@ -1,13 +1,15 @@
-import { Geist, Geist_Mono } from "next/font/google";
+import { Knewave, Nunito } from "next/font/google";
 import "./globals.css";
+import SiteHeader from "@/components/siteheader";
+import { ClerkProvider } from "@clerk/nextjs";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+// const knewaveRegular = Knewave({
+//   weight: "400",
+//   variable: "--font-knewave-regular",
+//   subsets: ["latin"],
+// });
+const nunito = Nunito({
+  variable: "--font-nunito",
   subsets: ["latin"],
 });
 
@@ -18,12 +20,15 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        {children}
-      </body>
-    </html>
+    <ClerkProvider>
+      <html lang="en">
+        <body>
+          <header>
+            <SiteHeader />
+          </header>
+          {children}
+        </body>
+      </html>
+    </ClerkProvider>
   );
 }

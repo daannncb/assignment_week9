@@ -22,5 +22,39 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  /* font-family: Arial, Helvetica, sans-serif; */
+}
+
+.headings {
+  font-weight: bolder;
+  font-size: larger;
+}
+
+.postBody {
+  /* font-weight: 300; */
+  font-size: medium;
+}
+
+.commentAuthor {
+  font-weight: 400;
+}
+
+.commentBody {
+  font-weight: 300;
+}
+/* Global stying checklist:
+large headers, posts, profile names
+small headers, comment author names, subheadings
+text bodies, post
+text bodies, comments
+header styling*/
+
+.largeHeader {
+  font-weight: 700;
+  font-size: xx-large;
+}
+
+.smallHeader {
+  font-weight: 600;
+  font-size: x-large;
 }
