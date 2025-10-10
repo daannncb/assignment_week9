@@ -8,7 +8,6 @@
 //           priority
 //         />
 
-import { SignInButton, SignUpButton } from "@clerk/nextjs";
 import { auth, currentUser } from "@clerk/nextjs/server";
 import Link from "next/link";
 import "./styles/homepageStyling.css";

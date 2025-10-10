@@ -7,7 +7,9 @@ export default function GlobalError({ error, reset }) {
       <body>
         <h2>Oh no! Something went wrong on that page! 🙈</h2>
         <p>{error.message}</p>
-        <button onClick={() => reset()}>Try again</button>
+        <Link href="/">
+          <button>Go Home</button>
+        </Link>
       </body>
     </html>
   );

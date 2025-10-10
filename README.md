@@ -5,8 +5,16 @@ User Stories
 🐿️ As a user, I want to create and manage my profile, including adding information like a biography, so that I can personalise my account.
 🐿️ As a user, I want to create my posts to be displayed on my profile page so that I can share and manage my content easily.
 Requirements
-🎯 Set up user sign-up and user login using Clerk.
-🎯 Create and display an error/not found page if the user visits a page that doesn’t exist.
+🎯 Set up user sign-up and user login using Clerk. TICK
+🎯 Create and display an error/not found page if the user visits a page that doesn’t exist. TICK -> link to more pages
 🎯 Use 1 or more Radix UI Primitive component, or something similar (e.g. use of a different component library to enhance UX, not just Tailwind).
 🎯 Enable users to create a user profile, and input profile information (such as a user biography) using a form. Users and user information should be stored in their own table in the database and handled with an appropriate route.
 🎯 Enable users to create posts associated with their Clerk userId. Posts should be displayed on the user’s profile page.
+
+## References
+
+https://developer.mozilla.org/en-US/docs/Web/HTML/How_to/Use_data_attributes#javascript_access
+There are some shenanigans going on here with "data-" in html attributes and css access with these. I scanned through and sorta just splattered them around a bit.
+
+https://medium.com/@tech.nadhifrafifaiz/no-flickering-just-themes-building-a-seamless-theme-switcher-in-next-js-ef359e7bac70
+This uses another package, ThemeProvider, but I didn't use that, just wrapping my components in it with the switch
