@@ -11,7 +11,7 @@ const knewave = Knewave({
   subsets: ["latin"],
 });
 
-export default async function SiteHeader({ user_id }) {
+export default async function SiteHeader() {
   const { isAuthenticated } = await auth();
   if (!isAuthenticated) {
     return (
@@ -30,9 +30,6 @@ export default async function SiteHeader({ user_id }) {
         <h1 className="siteHeaderTitle">Sharpish Kilo</h1>
         <div className="navBarOptions">
           <ThemeSwitch />
-          <Link href={`/users/${user_id}`}>
-            <p>Your Profile</p>
-          </Link>
           <SignOutButton></SignOutButton>
         </div>
       </div>

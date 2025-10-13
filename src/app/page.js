@@ -1,13 +1,3 @@
-// import Image from "next/image";
-// <Image
-//           className="dark:invert"
-//           src="/next.svg"
-//           alt="Next.js logo"
-//           width={180}
-//           height={38}
-//           priority
-//         />
-
 import { auth, currentUser } from "@clerk/nextjs/server";
 import Link from "next/link";
 import "./styles/homepageStyling.css";
@@ -41,7 +31,7 @@ export default async function Home() {
   const user = await currentUser();
   return (
     <div>
-      <h1 className="largeHeader">Welcome, {user.firstName}!</h1>
+      <h1 className="largeHeader">Welcome, {user?.firstName ?? "user"}!</h1>
     </div>
   );
 }

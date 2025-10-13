@@ -5,11 +5,6 @@ import { ClerkProvider } from "@clerk/nextjs";
 import { currentUser } from "@clerk/nextjs/server";
 import { db } from "../../dbConnection";
 
-// const knewaveRegular = Knewave({
-//   weight: "400",
-//   variable: "--font-knewave-regular",
-//   subsets: ["latin"],
-// });
 const nunito = Nunito({
   variable: "--font-nunito",
   subsets: ["latin"],
@@ -21,20 +16,12 @@ export const metadata = {
 };
 
 export default async function RootLayout({ children }) {
-  const userData = await currentUser();
-  const clerk_id = userData.id;
-  const data = await db.query(
-    `SELECT id FROM users WHERE clerk_id = '${clerk_id}'`
-  );
-
-  const user_id = data.rows[0].id;
-
   return (
     <ClerkProvider>
       <html lang="en">
         <body>
           <header>
-            <SiteHeader user_id={user_id} />
+            <SiteHeader />
           </header>
           {children}
         </body>
@@ -42,4 +29,3 @@ export default async function RootLayout({ children }) {
     </ClerkProvider>
   );
 }
-// theme={theme} setTheme={setTheme}
