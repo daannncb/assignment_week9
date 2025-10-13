@@ -1,8 +1,4 @@
-import {
-  auth,
-  clerkMiddleware,
-  createRouteMatcher,
-} from "@clerk/nextjs/server";
+import { clerkMiddleware, createRouteMatcher } from "@clerk/nextjs/server";
 
 const isProtected = createRouteMatcher(["/posts(.*)", "/users(.*)"]);
 //protects /posts and anthing after
