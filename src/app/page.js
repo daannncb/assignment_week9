@@ -5,7 +5,6 @@ import "./globals.css";
 
 export default async function Home() {
   const { isAuthenticated } = await auth();
-  //!put this into components?
   if (!isAuthenticated) {
     return (
       // <div className={homeStyling.homePageButtonsContainer}>
