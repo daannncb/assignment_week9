@@ -15,6 +15,6 @@ Requirements
 
 https://developer.mozilla.org/en-US/docs/Web/HTML/How_to/Use_data_attributes#javascript_access
 There are some shenanigans going on here with "data-" in html attributes and css access with these. I scanned through and sorta just splattered them around a bit.
+This was for my plans to use a switch to change for light to dark, but I ran into issues with wrapping my layout in a client component and the changes that would involve - button, sadly, does nothing
 
-https://medium.com/@tech.nadhifrafifaiz/no-flickering-just-themes-building-a-seamless-theme-switcher-in-next-js-ef359e7bac70
-This uses another package, ThemeProvider, but I didn't use that, just wrapping my components in it with the switch
+https://www.radix-ui.com/primitives/docs/components/switch

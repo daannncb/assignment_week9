@@ -3,7 +3,7 @@ import { Knewave } from "next/font/google";
 import { SignOutButton } from "@clerk/nextjs";
 import Link from "next/link";
 import { auth } from "@clerk/nextjs/server";
-import GoofySwitch from "./sillyswitch";
+import GoofySwitch from "./Sillyswitch";
 
 const knewave = Knewave({
   weight: "400",

@@ -29,8 +29,8 @@ export default async function Home() {
   }
   const user = await currentUser();
   return (
-    <div>
-      <h1 className="largeHeader">Welcome, {user?.firstName ?? "user"}!</h1>
+    <div className="welcomeBox">
+      <h1 className="welcomeMessage">Welcome, {user?.firstName ?? "user"}!</h1>
     </div>
   );
 }

@@ -2,6 +2,7 @@
 
 import { db } from "../../../dbConnection";
 import { auth, currentUser } from "@clerk/nextjs/server";
+import "@/app/globals.css";
 
 export default async function NewPost() {
   //query to get user id? available in clerk - import user/ currentUser()
@@ -31,14 +32,18 @@ export default async function NewPost() {
       <div>
         <div>
           <form action={handleSubmit}>
-            <fieldset>
+            <fieldset className="fieldset">
               <legend>Add a post:</legend>
               <label htmlFor="postTitle" aria-required>
                 What would you like to title your post?
               </label>
-              <input type="textArea" name="postTitle" />
+              <input
+                type="textArea"
+                name="postTitle"
+                className="postTitleBox"
+              />
               <label htmlFor="postBody">What would you like to say?</label>
-              <input type="textArea" name="postBody" />
+              <input type="textArea" name="postBody" className="postBodyBox" />
               <button type="submit">Post</button>
             </fieldset>
           </form>

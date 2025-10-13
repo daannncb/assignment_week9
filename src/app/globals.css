@@ -74,3 +74,53 @@ header styling*/
 .createProfileForm {
   background-color: peru;
 }
+
+.welcomeBox {
+  height: 30vw;
+  align-content: center;
+}
+.welcomeMessage {
+  font-family: "Nunito", sans-serif;
+  font-weight: 700;
+  font-size: xx-large;
+  display: flex;
+  justify-content: center;
+}
+.postsPageBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+.postBox {
+  display: flex;
+  flex-direction: column;
+  width: 100vw;
+}
+
+.postHeader {
+  font-family: "Nunito", sans-serif;
+  font-weight: 700;
+  font-size: x-large;
+}
+
+.postBody {
+  font-family: "Nunito", sans-serif;
+}
+
+.fieldset {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.postTitleBox {
+  background-color: white;
+  color: #0a0a0a;
+}
+.postBodyBox {
+  background-color: white;
+  color: #0a0a0a;
+  width: 30vw;
+  height: 10vh;
+}
