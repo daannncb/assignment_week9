@@ -3,7 +3,7 @@ import { Knewave } from "next/font/google";
 import { SignOutButton } from "@clerk/nextjs";
 import Link from "next/link";
 import { auth } from "@clerk/nextjs/server";
-import ThemeSwitch from "./themeswitch";
+import GoofySwitch from "./sillyswitch";
 
 const knewave = Knewave({
   weight: "400",
@@ -29,7 +29,7 @@ export default async function SiteHeader() {
       <div className="siteHeaderContainer">
         <h1 className="siteHeaderTitle">Sharpish Kilo</h1>
         <div className="navBarOptions">
-          <ThemeSwitch />
+          <GoofySwitch />
           <SignOutButton></SignOutButton>
         </div>
       </div>

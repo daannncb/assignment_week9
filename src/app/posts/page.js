@@ -5,15 +5,6 @@ import { db } from "../../../dbConnection";
 import Link from "next/link";
 
 export default async function Posts() {
-  // const user = await currentUser();
-  // const name = user.name;
-  // console.log(user);
-  // console.log(user.id);
-  // console.log(user.firstName);
-  // console.log(user.lastName);
-
-  //get posts
-  //map posts
   const query = await db.query(
     `SELECT post_id, title, body FROM uposts ORDER BY post_date`
   );

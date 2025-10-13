@@ -30,8 +30,10 @@ export default async function ViewProfilePage({ params }) {
         {postData.map((post) => {
           return (
             <div key={post.post_id}>
-              <h1>{post.title}</h1>
-              <h1>{post.to_char}</h1>
+              <div>
+                <h1>{post.title}</h1>
+                <h1>{post.to_char}</h1>
+              </div>
               <p>{post.body}</p>
             </div>
           );
