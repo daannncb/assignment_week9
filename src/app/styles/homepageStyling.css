@@ -8,7 +8,6 @@
   padding-left: 2rem;
   padding-right: 2rem;
 }
-/* media query grid template ROWS! */
 
 .homePageButtons {
   display: flex;
@@ -17,8 +16,8 @@
   height: auto;
   justify-content: center;
   align-items: center;
-  background-color: green;
-  border: 4px solid blue;
+  background-color: rgb(68, 68, 68);
+  border: 4px solid rgb(255, 255, 255);
   border-radius: 100px;
   font-family: "Nunito", sans-serif;
 }

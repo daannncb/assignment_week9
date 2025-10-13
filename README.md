@@ -11,6 +11,18 @@ Requirements
 🎯 Enable users to create a user profile, and input profile information (such as a user biography) using a form. Users and user information should be stored in their own table in the database and handled with an appropriate route.
 🎯 Enable users to create posts associated with their Clerk userId. Posts should be displayed on the user’s profile page.
 
+## Reflections
+
+This was a disappointing endpoint for this project. Where I left things on Friday was pretty good, but there was such a lack of time over the weekend for me to get anything changed, and when I sat down to sort it out, realised there were far more issues than I thought.
+
+I was convinced things were working fine, and they were, until I signed out of a test account and tried to use the site unauthenticated. Turns out there were quite a few problems then.
+
+Deploying to vercel took some doing, as everywhere I'd called currentUser() was returning null for the signed out status, and vercel was desperately trying to render these erroring pages in a way I had not anticipated.
+
+I think one of the bigger problems I had here was not robustly testing as I went, and built problems on top of problems, which took a whole lot of finding once I realised there was an issue.
+
+I've hit a good few requirements, but with a free weekend (best buds joint 30th) I could have actually made something of this. Major issues abound, but particularly user's names not displaying on posts, generally shoddy styles, no redirecting, an abandonment of theme switching, and error pages removed due to suspicion they were causing deployment issues. Page not found works, though.
+
 ## References
 
 https://developer.mozilla.org/en-US/docs/Web/HTML/How_to/Use_data_attributes#javascript_access

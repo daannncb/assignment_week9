@@ -15,13 +15,6 @@
   --foreground: #ffffff;
 }
 
-/* @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-} */
-
 @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;
@@ -32,7 +25,6 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  /* font-family: Arial, Helvetica, sans-serif; */
 }
 
 .headings {
@@ -41,7 +33,6 @@ body {
 }
 
 .postBody {
-  /* font-weight: 300; */
   font-size: medium;
 }
 
@@ -52,12 +43,6 @@ body {
 .commentBody {
   font-weight: 300;
 }
-/* Global stying checklist:
-large headers, posts, profile names
-small headers, comment author names, subheadings
-text bodies, post
-text bodies, comments
-header styling*/
 
 .largeHeader {
   font-family: "Nunito", sans-serif;
